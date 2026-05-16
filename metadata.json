@@ -1,0 +1,6 @@
+{
+  "name": "Ink & Image",
+  "description": "An AI-powered creative writing interface that transforms images into atmospheric story openings with expressive narration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
